@@ -1,0 +1,16 @@
+127.0.0.1 - - [01/Jan/2027 11:09:33] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 11:09:33] "GET /assets/hero-fachada.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 11:09:33] "GET /styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 11:09:33] "GET /script.js HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 11:09:33] "GET /assets/muralha-paulista-camera-led.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 11:09:33] code 404, message File not found
+127.0.0.1 - - [01/Jan/2027 11:09:33] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [01/Jan/2027 11:11:28] "HEAD /assets/galeria-portao-uhf.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 11:12:07] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 11:12:07] "GET /styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 11:12:07] "GET /assets/hero-fachada.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [01/Jan/2027 11:12:07] "GET /script.js HTTP/1.1" 304 -
+127.0.0.1 - - [01/Jan/2027 11:12:07] "GET /assets/galeria-leitor-facial.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 11:12:07] "GET /assets/galeria-fechadura-eletronica.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 11:12:07] "GET /assets/muralha-paulista-camera-led.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [01/Jan/2027 11:12:07] "GET /assets/galeria-portao-uhf.jpg HTTP/1.1" 200 -

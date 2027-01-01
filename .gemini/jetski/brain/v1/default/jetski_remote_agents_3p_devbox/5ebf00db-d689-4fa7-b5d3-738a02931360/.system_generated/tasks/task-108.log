@@ -1,0 +1,10 @@
+127.0.0.1 - - [01/Jan/2027 11:33:34] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 11:33:34] "GET /styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 11:33:34] "GET /assets/muralha-paulista-camera-led.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 11:33:34] "GET /assets/hero-fachada.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 11:33:34] "GET /assets/logo-conecta-lateral.png HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 11:33:34] "GET /assets/galeria-portao-uhf.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 11:33:34] "GET /assets/galeria-fechadura-eletronica.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 11:33:34] "GET /script.js HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 11:33:34] "GET /assets/galeria-leitor-facial.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 11:33:34] "GET /assets/logo-conecta-icone.png HTTP/1.1" 200 -

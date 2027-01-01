@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conecta — Segurança Eletrônica, Muralha Paulista e Automação</title>
+  <meta
+    name="description"
+    content="Instalação profissional e venda direta de câmeras de segurança, integração ao Muralha Paulista, câmeras sem fio para elevadores, portões automáticos, fechaduras eletrônicas, controle de acesso e automação. Mais de 20 anos de experiência."
+  />
+  <meta name="theme-color" content="#0284c7" />
+  <link rel="icon" type="image/png" href="assets/logo-conecta-icone.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Conecta — Segurança e Tecnologia Inteligente para seu Imóvel" />
+  <meta
+    property="og:description"
+    content="Mais de 20 anos de experiência e +6.000 clientes atendidos. Solicite seu orçamento rápido pelo WhatsApp."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ======================================================================
+       1. BARRA DE NAVEGAÇÃO (HEADER)
+       ====================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-logo" aria-label="Conecta — Voltar ao início">
+        <img
+          src="assets/logo-conecta-lateral.png"
+          alt="Conecta"
+          class="brand-logo-img"
+          width="144"
+          height="48"
+          loading="eager"
+        />
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#muralha-paulista">Muralha Paulista</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+
+      <a
+        href="https://wa.me/5513996692516?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Conecta%20e%20gostaria%20de%20um%20or%C3%A7amento"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-primary btn-sm header-cta"
+        id="header-whatsapp-cta"
+      >
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+        </svg>
+        Orçamento via WhatsApp
+      </a>
+
+      <button
+        type="button"
+        class="mobile-menu-btn"
+        id="mobile-menu-btn"
+        aria-label="Abrir menu de navegação"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <svg id="menu-icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+        <svg id="menu-icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" style="display: none;">
+          <line x1="6" y1="6" x2="18" y2="18" />
+          <line x1="18" y1="6" x2="6" y2="18" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav class="mobile-drawer" id="mobile-drawer" aria-label="Menu móvel">
+    <a href="#servicos" class="mobile-link">Serviços</a>
+    <a href="#muralha-paulista" class="mobile-link">Muralha Paulista</a>
+    <a href="#galeria" class="mobile-link">Galeria</a>
+    <a href="#duvidas" class="mobile-link">Dúvidas</a>
+    <a
+      href="https://wa.me/5513996692516?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Conecta%20e%20gostaria%20de%20um%20or%C3%A7amento"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn btn-primary"
+    >
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+      </svg>
+      Orçamento via WhatsApp
+    </a>
+  </nav>
+
+  <main id="inicio">
+    <!-- ======================================================================
+         2. SEÇÃO PRINCIPAL (HERO SECTION)
+         ====================================================================== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title">Segurança e Tecnologia Inteligente para seu Imóvel.</h1>
+          <p class="hero-subtitle">
+            Instalação profissional e venda direta para residências, empresas, lojas e condomínios.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              href="https://wa.me/5513996692516?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Conecta%20e%20gostaria%20de%20um%20or%C3%A7amento"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-lg"
+              id="hero-whatsapp-cta"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+              </svg>
+              Solicitar Orçamento no WhatsApp
+            </a>
+            <span class="hero-meta-note">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Atendimento 100% móvel · Sem compromisso
+            </span>
+          </div>
+
+          <!-- Faixa de Autoridade -->
+          <div class="authority-strip" aria-label="Diferenciais da Conecta">
+            <div class="authority-item">
+              <div class="authority-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2l7 4v6c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6l7-4z" />
+                  <polyline points="9 12 11 14 15 10" />
+                </svg>
+              </div>
+              <div class="authority-text">
+                <strong>+20 anos</strong>
+                <span>de experiência no mercado</span>
+              </div>
+            </div>
+
+            <div class="authority-item">
+              <div class="authority-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </div>
+              <div class="authority-text">
+                <strong>+6.000 clientes</strong>
+                <span>atendidos com confiança</span>
+              </div>
+            </div>
+
+            <div class="authority-item">
+              <div class="authority-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                </svg>
+              </div>
+              <div class="authority-text">
+                <strong>Atendimento ágil</strong>
+                <span>para residências, comércios e condomínios</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <!-- SUBSTITUIR POR FOTO REAL: assets/hero-fachada.jpg -->
+          <div class="hero-image-frame">
+            <img
+              src="assets/hero-fachada.jpg"
+              alt="Câmera de segurança dome discreta instalada sob beiral de fachada residencial moderna sem fios aparentes"
+              width="800"
+              height="600"
+              loading="eager"
+            />
+            <div class="hero-float-card">
+              <div class="hero-float-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+              </div>
+              <div>
+                <strong>Acabamento limpo e protegido</strong>
+                <span>Fiação oculta e venda direta de equipamentos</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. SEÇÃO DE DESTAQUE — MURALHA PAULISTA
+         ====================================================================== -->
+    <section class="muralha-section" id="muralha-paulista">
+      <div class="container">
+        <article class="muralha-card reveal">
+          <div class="muralha-content">
+            <span class="muralha-tag">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+              Especialidade Conecta
+            </span>
+
+            <h2 class="muralha-title">Câmeras Conectadas ao Muralha Paulista</h2>
+            <p class="muralha-desc">
+              Aumente a segurança da sua rua, comércio ou condomínio com integração inteligente ao programa de monitoramento.
+            </p>
+
+            <div class="muralha-highlight-box">
+              <strong>Instalação discreta e elegante — sem uso de totens grandes</strong>
+              <p>
+                Trabalhamos com uma câmera compacta e discreta instalada sobre caixa preta de acomodação dos fios com LED azul, transmitindo segurança sem poluir a fachada do seu imóvel.
+              </p>
+            </div>
+
+            <ul class="muralha-features">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Sem totens grandes na calçada
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Caixa preta com LED azul
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Fiação 100% acomodada
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Integração inteligente ativa
+              </li>
+            </ul>
+
+            <div class="muralha-cta-wrap">
+              <a
+                href="https://wa.me/5513996692516?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Conecta%20e%20gostaria%20de%20um%20or%C3%A7amento"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-lg"
+                id="muralha-whatsapp-cta"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                </svg>
+                Quero instalar no meu imóvel
+              </a>
+            </div>
+          </div>
+
+          <div class="muralha-media">
+            <!-- SUBSTITUIR POR FOTO REAL: assets/muralha-paulista-camera-led.jpg -->
+            <div class="muralha-image-wrap">
+              <img
+                src="assets/muralha-paulista-camera-led.jpg"
+                alt="Câmera compacta branca instalada sobre caixa preta de acomodação dos fios com LED azul discreto na fachada"
+                width="800"
+                height="600"
+                loading="eager"
+              />
+            </div>
+            <p class="muralha-caption">
+              <span class="led-dot" aria-hidden="true"></span>
+              Padrão Conecta: câmera compacta + caixa preta com LED azul
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. NOSSOS SERVIÇOS
+         ====================================================================== -->
+    <section class="services-section" id="servicos">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Nossos Serviços</span>
+          <h2 class="section-title">Soluções completas em segurança e automação</h2>
+          <p class="section-subtitle">
+            Venda direta de equipamentos de confiança e instalação técnica com acabamento impecável.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 7l-7 5 7 5V7z" />
+                <rect x="1" y="5" width="15" height="14" rx="2" ry="2" />
+              </svg>
+            </div>
+            <h3>Câmeras de Segurança</h3>
+            <p>Instalação e venda de câmeras IP, Wi-Fi e modelos com captação de áudio.</p>
+            <a
+              href="https://wa.me/5513996692516?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Conecta%20e%20gostaria%20de%20um%20or%C3%A7amento"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="service-link"
+            >
+              Pedir orçamento
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                <line x1="12" y1="20" x2="12.01" y2="20" />
+              </svg>
+            </div>
+            <h3>Câmeras sem fio para elevadores</h3>
+            <p>Mais qualidade de imagem e chega de fio quebrando dentro do elevador.</p>
+            <a
+              href="https://wa.me/5513996692516?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Conecta%20e%20gostaria%20de%20um%20or%C3%A7amento"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="service-link"
+            >
+              Pedir orçamento
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="16" rx="2" />
+                <line x1="3" y1="9" x2="21" y2="9" />
+                <line x1="3" y1="14" x2="21" y2="14" />
+                <line x1="12" y1="9" x2="12" y2="20" />
+              </svg>
+            </div>
+            <h3>Portões Automáticos</h3>
+            <p>Instalação e reparo rápido, abertura remota pelo celular e abertura automática via tag UHF.</p>
+            <a
+              href="https://wa.me/5513996692516?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Conecta%20e%20gostaria%20de%20um%20or%C3%A7amento"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="service-link"
+            >
+              Pedir orçamento
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                <circle cx="12" cy="16" r="1.2" fill="currentColor" />
+              </svg>
+            </div>
+            <h3>Fechaduras Eletrônicas</h3>
+            <p>Modelos convencionais e com conexão Wi-Fi para abertura remota via aplicativo.</p>
+            <a
+              href="https://wa.me/5513996692516?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Conecta%20e%20gostaria%20de%20um%20or%C3%A7amento"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="service-link"
+            >
+              Pedir orçamento
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+                <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+                <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+                <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+                <circle cx="12" cy="10" r="2.5" />
+                <path d="M8.5 16.5a4 4 0 0 1 7 0" />
+              </svg>
+            </div>
+            <h3>Controle de Acesso</h3>
+            <p>Leitores de tags e sistemas de reconhecimento facial com aplicativo próprio.</p>
+            <a
+              href="https://wa.me/5513996692516?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Conecta%20e%20gostaria%20de%20um%20or%C3%A7amento"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="service-link"
+            >
+              Pedir orçamento
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z" />
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                <line x1="12" y1="19" x2="12" y2="23" />
+                <line x1="8" y1="23" x2="16" y2="23" />
+              </svg>
+            </div>
+            <h3>Automação Residencial</h3>
+            <p>Controle sua casa ou escritório por comando de voz.</p>
+            <a
+              href="https://wa.me/5513996692516?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Conecta%20e%20gostaria%20de%20um%20or%C3%A7amento"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="service-link"
+            >
+              Pedir orçamento
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. QUEM ATENDEMOS
+         ====================================================================== -->
+    <section class="audience-section" aria-label="Quem atendemos">
+      <div class="container audience-wrapper">
+        <span class="audience-label">Atendimento sob medida para cada tipo de imóvel</span>
+        <div class="audience-grid">
+          <div class="audience-item reveal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 10.5L12 3l9 7.5" />
+              <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5" />
+              <path d="M9 21v-7h6v7" />
+            </svg>
+            <span>Residências</span>
+          </div>
+
+          <div class="audience-item reveal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="4" y="2" width="16" height="20" rx="2" />
+              <line x1="9" y1="7" x2="10" y2="7" />
+              <line x1="14" y1="7" x2="15" y2="7" />
+              <line x1="9" y1="12" x2="10" y2="12" />
+              <line x1="14" y1="12" x2="15" y2="12" />
+              <path d="M10 22v-4h4v4" />
+            </svg>
+            <span>Condomínios</span>
+          </div>
+
+          <div class="audience-item reveal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="7" width="20" height="14" rx="2" />
+              <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+              <line x1="2" y1="13" x2="22" y2="13" />
+            </svg>
+            <span>Empresas</span>
+          </div>
+
+          <div class="audience-item reveal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 9l1.5-5h15L21 9" />
+              <path d="M4 9v11a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V9" />
+              <path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0" />
+            </svg>
+            <span>Lojas e Comércios</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         6. GALERIA DE SERVIÇOS REAIS (PORTFÓLIO)
+         ====================================================================== -->
+    <section class="gallery-section" id="galeria">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Portfólio</span>
+          <h2 class="section-title">Instalações Reais da Conecta</h2>
+          <p class="section-subtitle">
+            Acabamento limpo, fiação protegida e funcionamento garantido.
+          </p>
+        </div>
+
+        <div class="gallery-track" id="gallery-track">
+          <!-- SUBSTITUIR POR FOTO REAL: assets/muralha-paulista-camera-led.jpg -->
+          <button type="button" class="gallery-card reveal" aria-label="Ampliar foto: Câmera com caixa preta e LED azul">
+            <div class="gallery-thumb">
+              <img
+                src="assets/muralha-paulista-camera-led.jpg"
+                alt="Câmera compacta instalada sobre caixa preta com LED azul para Muralha Paulista"
+                width="640"
+                height="480"
+                loading="eager"
+              />
+              <span class="placeholder-badge">Espaço para foto real</span>
+              <span class="gallery-zoom-hint" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  <line x1="11" y1="8" x2="11" y2="14" />
+                  <line x1="8" y1="11" x2="14" y2="11" />
+                </svg>
+              </span>
+            </div>
+            <div class="gallery-body">
+              <span class="gallery-category">Muralha Paulista</span>
+              <h3>Câmera com caixa preta e LED azul</h3>
+              <p>Acabamento discreto e fiação totalmente acomodada sem totens grandes.</p>
+            </div>
+          </button>
+
+          <!-- SUBSTITUIR POR FOTO REAL: assets/galeria-portao-uhf.jpg -->
+          <button type="button" class="gallery-card reveal" aria-label="Ampliar foto: Portão automático com leitor UHF">
+            <div class="gallery-thumb">
+              <img
+                src="assets/galeria-portao-uhf.jpg"
+                alt="Portão automático de alumínio com antena leitora UHF discreta instalada no muro"
+                width="640"
+                height="480"
+                loading="eager"
+              />
+              <span class="placeholder-badge">Espaço para foto real</span>
+              <span class="gallery-zoom-hint" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  <line x1="11" y1="8" x2="11" y2="14" />
+                  <line x1="8" y1="11" x2="14" y2="11" />
+                </svg>
+              </span>
+            </div>
+            <div class="gallery-body">
+              <span class="gallery-category">Portões Automáticos</span>
+              <h3>Abertura via celular e tag UHF</h3>
+              <p>Entrada ágil e segura sem precisar apertar controle remoto.</p>
+            </div>
+          </button>
+
+          <!-- SUBSTITUIR POR FOTO REAL: assets/galeria-fechadura-eletronica.jpg -->
+          <button type="button" class="gallery-card reveal" aria-label="Ampliar foto: Fechadura eletrônica Wi-Fi">
+            <div class="gallery-thumb">
+              <img
+                src="assets/galeria-fechadura-eletronica.jpg"
+                alt="Fechadura eletrônica digital preta fosca instalada em porta de madeira"
+                width="640"
+                height="480"
+                loading="eager"
+              />
+              <span class="placeholder-badge">Espaço para foto real</span>
+              <span class="gallery-zoom-hint" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  <line x1="11" y1="8" x2="11" y2="14" />
+                  <line x1="8" y1="11" x2="14" y2="11" />
+                </svg>
+              </span>
+            </div>
+            <div class="gallery-body">
+              <span class="gallery-category">Fechaduras Eletrônicas</span>
+              <h3>Fechadura digital Wi-Fi</h3>
+              <p>Acesso por senha, biometria ou abertura remota pelo aplicativo.</p>
+            </div>
+          </button>
+
+          <!-- SUBSTITUIR POR FOTO REAL: assets/galeria-leitor-facial.jpg -->
+          <button type="button" class="gallery-card reveal" aria-label="Ampliar foto: Leitor de reconhecimento facial">
+            <div class="gallery-thumb">
+              <img
+                src="assets/galeria-leitor-facial.jpg"
+                alt="Terminal de reconhecimento facial instalado em hall de condomínio moderno"
+                width="640"
+                height="480"
+                loading="eager"
+              />
+              <span class="placeholder-badge">Espaço para foto real</span>
+              <span class="gallery-zoom-hint" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  <line x1="11" y1="8" x2="11" y2="14" />
+                  <line x1="8" y1="11" x2="14" y2="11" />
+                </svg>
+              </span>
+            </div>
+            <div class="gallery-body">
+              <span class="gallery-category">Controle de Acesso</span>
+              <h3>Reconhecimento facial</h3>
+              <p>Identificação rápida com aplicativo próprio para moradores e equipes.</p>
+            </div>
+          </button>
+        </div>
+
+        <!-- Mobile Carousel Controls -->
+        <div class="gallery-controls" aria-label="Navegação da galeria">
+          <button type="button" class="carousel-btn" id="gallery-prev" aria-label="Foto anterior">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+          </button>
+          <div class="carousel-dots" id="gallery-dots"></div>
+          <button type="button" class="carousel-btn" id="gallery-next" aria-label="Próxima foto">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SEÇÃO DE DÚVIDAS FREQUENTES (FAQ)
+         ====================================================================== -->
+    <section class="faq-section" id="duvidas">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Dúvidas Frequentes</span>
+          <h2 class="section-title">Respostas rápidas antes de pedir seu orçamento</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item reveal" data-open="true">
+            <button type="button" class="faq-question" aria-expanded="true">
+              <span>Como funciona a instalação para o Muralha Paulista?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>Instalamos uma câmera compacta e discreta sobre caixa preta própria para acomodação dos fios com LED azul, sem uso de totens grandes. A fachada permanece limpa e o equipamento fica pronto para integração ao monitoramento.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" data-open="false">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Por que escolher câmera sem fio para elevadores?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>Com a transmissão sem fio dedicada, você elimina o desgaste constante dos cabos móveis no poço do elevador. O resultado é imagem muito mais nítida, estável e o fim da manutenção recorrente por fio quebrado.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" data-open="false">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Vocês vendem os equipamentos ou apenas instalam?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>Fazemos os dois: venda direta de equipamentos selecionados com procedência e instalação técnica profissional, já configurados e testados com você na hora.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" data-open="false">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>A Conecta tem loja física para visita?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>Nosso atendimento é 100% móvel e direto no seu imóvel. Avaliamos o local, indicamos a melhor solução e executamos o serviço com agilidade sem você precisar se deslocar.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" data-open="false">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Como solicitar um orçamento rápido?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>É só clicar em qualquer botão de WhatsApp nesta página. Você fala diretamente com um especialista com mais de 20 anos de experiência e recebe uma proposta clara e sem compromisso.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         7. CHAMADA FINAL (CTA DE FECHAMENTO)
+         ====================================================================== -->
+    <section class="final-cta-section">
+      <div class="container">
+        <div class="final-cta-box reveal">
+          <div class="final-cta-inner">
+            <h2>Pronto para proteger o que importa?</h2>
+            <p>
+              Fale diretamente com um especialista com mais de 20 anos de experiência. Atendimento rápido e orçamento sem compromisso.
+            </p>
+            <div class="final-cta-actions">
+              <a
+                href="https://wa.me/5513996692516?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Conecta%20e%20gostaria%20de%20um%20or%C3%A7amento"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-sky btn-lg"
+                id="final-whatsapp-cta"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                </svg>
+                Chamar no WhatsApp Agora
+              </a>
+              <span class="final-cta-reassurance">Resposta direta pelo WhatsApp · (13) 99669-2516</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       8. RODAPÉ (SEM ENDEREÇO FÍSICO / SEM MAPA)
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#inicio" class="brand-logo" aria-label="Conecta — Topo">
+            <img
+              src="assets/logo-conecta-lateral.png"
+              alt="Conecta"
+              class="brand-logo-img footer-logo-img"
+              width="174"
+              height="58"
+              loading="eager"
+            />
+          </a>
+          <p>Mais de 20 anos entregando segurança e tecnologia.</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navegação</h3>
+          <ul class="footer-links">
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#muralha-paulista">Muralha Paulista</a></li>
+            <li><a href="#galeria">Galeria</a></li>
+            <li><a href="#duvidas">Dúvidas</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Atendimento e Contato</h3>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <polyline points="12 7 12 12 15 15" />
+            </svg>
+            <span>Atendimento 100% móvel e local — vamos até a sua residência, loja, empresa ou condomínio.</span>
+          </div>
+          <a
+            href="https://wa.me/5513996692516?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Conecta%20e%20gostaria%20de%20um%20or%C3%A7amento"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-wa-link"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+            </svg>
+            WhatsApp: (13) 99669-2516
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2027 Conecta Segurança Eletrônica e Automação. Todos os direitos reservados.</span>
+        <span>Venda direta e instalação profissional.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       BOTÃO FLUTUANTE DO WHATSAPP
+       ====================================================================== -->
+  <a
+    href="https://wa.me/5513996692516?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Conecta%20e%20gostaria%20de%20um%20or%C3%A7amento"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-fab"
+    id="floating-whatsapp-btn"
+    aria-label="Solicitar orçamento pelo WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+    </svg>
+    <span class="whatsapp-fab-label">Orçamento</span>
+  </a>
+
+  <!-- ======================================================================
+       MODAL LIGHTBOX DA GALERIA
+       ====================================================================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Fechar visualização">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="6" y1="6" x2="18" y2="18" />
+          <line x1="18" y1="6" x2="6" y2="18" />
+        </svg>
+      </button>
+      <div class="lightbox-image-wrap">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+      <div class="lightbox-footer">
+        <div>
+          <h3 id="lightbox-title"></h3>
+          <p id="lightbox-desc"></p>
+        </div>
+        <a
+          href="https://wa.me/5513996692516?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Conecta%20e%20gostaria%20de%20um%20or%C3%A7amento"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-sm"
+        >
+          Pedir orçamento igual
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
