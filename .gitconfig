@@ -1,0 +1,6 @@
+[credential "https://github.com"]
+	helper = 
+	helper = !'/opt/antigravity/plugins/github/skills/github/scripts/gh' auth git-credential
+[user]
+	name = contatoconectapg-oss
+	email = 272492855+contatoconectapg-oss@users.noreply.github.com
